@@ -417,7 +417,7 @@ Täler mit hohen Gebirgsketten, die sich in aufeinanderfolgenden Stufen
 Erde, ihren Höhepunkt erreichen.
 
 :::: {.wrap-100 .caption .align-center}
-![Gaurisankar (Mt. Everest), 29.002 Fuß, von Sikkim aus gesehen.](Workman_078.jpg "BGaurisankar (Mt. Everest), 29.002 Fuß, von Sikkim aus gesehen."){#b078}
+![Gaurisankar (Mt. Everest), 29.002 Fuß, von Sikkim aus gesehen.](Workman_078.jpg "Gaurisankar (Mt. Everest), 29.002 Fuß, von Sikkim aus gesehen."){#b078}
 ::::
 
 Die üppige tropische Vegetation der Täler – Baumfarne, gewaltige
